@@ -16,7 +16,7 @@ Pad:      13_browser.html
 Het eerste deel toont aan welke protocol er gebruikt wordt. Hierbij de HTTP, er is ook een HTTPS variant. Die is veiliger. Dan komt het gedeelte wat de server identificeert en dan het pad wat aangeeft welk document we precies in willen zien.
 
 # HTML
-HTML - Hypertext Markup Language is het document formaat dat websites gebruiken. De HTML bevat text wat onderschreden wordt in verschillende "tags" zoals een paragraaf, alinea of kopstukken. HTML bevat een <head> en <body>. In de head staat meestal metadata wat niet te zien is op de website zelf. In de body staat de tekst met eventueel fotos. Hiervoor zijn de p, h1 en img tags voor.
+HTML - Hypertext Markup Language is het document formaat dat websites gebruiken. De HTML bevat text wat onderschreden wordt in verschillende "tags" zoals een paragraaf, alinea of kopstukken. HTML bevat een head en body. In de head staat meestal metadata wat niet te zien is op de website zelf. In de body staat de tekst met eventueel fotos. Hiervoor zijn de p, h1 en img tags voor.
 
 # HTML and JavaScript
 Om javascript in de html te laden gebruik je een script tag. Dat gebeurt als volgt:
