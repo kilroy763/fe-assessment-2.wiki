@@ -30,4 +30,4 @@ console.log(auto());
 Dit geeft ook Suzuki mee omdat de variabele een naam krijgt in de functie maar voor de return. Als de variabele na de return pas wordt aangemaakt werkt het niet. Ook werkt console.log(merk) niet omdat die in de functie staat.
 
 
-mmtuts. (2018). 16: JavaScript Scopes | Local Scope and Global Scope in JavaScript | JavaScript Tutorial | mmtuts [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=hTU1OSbnov8
+mmtuts. (2018). 16: JavaScript Scopes | Local Scope and Global Scope in JavaScript | JavaScript Tutorial | mmtuts [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=hTU1OSbnov8 op 2 april 2020
