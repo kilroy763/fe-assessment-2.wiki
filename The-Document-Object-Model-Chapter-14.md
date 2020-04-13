@@ -33,5 +33,11 @@ clientWidth of clientHeight geeft je de hoogte of breedte wat een inline element
 getBoundingClientRect geeft je direct alle properties van een element. het aantal pixels boven, onder, links en rechts.
 
 # Styling
-Er zijn verschillende style tags. Bijv een strong of een a die een blauwe kleur heeft.
+Er zijn verschillende style tags. Bijv een strong of een a die een blauwe kleur heeft. De blauwe kleur kan je veranderen door style="color: green". Dit is alleen geen correcte manier en je kan het beter toepassen in een los css bestand.
 
+# Cascading styles
+In Cascading Style Sheets ofterwel CSS kan je verschillende elementen van je HTML aanpassen. Je kan ze een andere kleur geven of groter maken maar kan ze ook een hele lijn in laten nemen of juist 2 elementen naast elkaar zetten.
+
+# Query selectors
+De querySelectorAll kan je teruggeven hoevaak een tag voorkomt in html. Stel je vraagt     
+return document.querySelectorAll(selector).length; en je doet console.log(count("p")); Krijg je het aantal p tags terug van de console. Je hebt ook querySelector. Die is specifiek voor 1 element.
