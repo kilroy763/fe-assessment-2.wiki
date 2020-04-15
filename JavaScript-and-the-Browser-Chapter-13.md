@@ -20,7 +20,9 @@ HTML - Hypertext Markup Language is het document formaat dat websites gebruiken.
 
 # HTML and JavaScript
 Om javascript in de html te laden gebruik je een script tag. Dat gebeurt als volgt:
+```
 <script src="index.js"></script>
+```
 Hierdoor leest de HTML het JavaScript bestand waar verschillende code's in kunnen staan die invloed hebben op de HTMl. Zoals het draaien van een knopje of het tonen van text achter een foto.
 
 # In the sandbox
