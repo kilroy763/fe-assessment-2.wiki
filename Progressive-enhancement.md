@@ -23,3 +23,22 @@ Dit toont een simpel input blokje met ervoor de label en erachter het gekozen be
 in css maak je het hele formulier mooi en style je de volledige pagina. Je geeft de image een grootte mee en maakt het input veld mooier.
 
 #### Javascript
+Met Javascript voeg je een element toe die niet van belang is maar het wel gebruiksvriendelijker maakt. Met javascript gebruik je de volgende code de afbeelding te tonen zodat de gebruiker weet welke afbeelding hij gekozen heeft. 
+``` 
+function ziebestand() {                                                                         
+  voorbeeld = document.querySelector('img');        
+  bestand = document.querySelector('input[type=file]').files[0];
+  lezer = new FileReader();
+
+  lezer.onloadend = function () {
+    voorbeeld.src = lezer.result;
+  }
+  lezer.readAsDataURL(bestand);
+
+  var lezer;
+  var bestand;
+  var voorbeeld;
+  var foto = lezer.result
+}
+``` 
+
