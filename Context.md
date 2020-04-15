@@ -2,7 +2,7 @@
 
 Wanneer een method in een object staat. Pakt 'this' alles mee van dat object en logt dat.
 Bijvoorbeeld:
-
+```
 const video = {
       title : 'a',
       play() {
@@ -15,7 +15,7 @@ video.stop = function() {
 }
 
 video.stop
-
+```
 Ondanks dat video.stop wordt aangeroepen neemt die alsnog de elementen mee van const video omdat die onderdeel uitmaken van het video object.
 Als dit gedaan wordt in een function dan pakt het this element de window object erbij.
 
