@@ -9,7 +9,7 @@ button.addEventListener("click", once) staat toe dat er maar 1 keer geklikt word
 
 # Event objects
 Je kan ook zien met de muis welk deel van de muis is gebruikt om te klikken. Dat doe je als volgt:
-
+```
 <button>Click me any way you want</button>
 <script>
   let button = document.querySelector("button");
@@ -23,7 +23,7 @@ Je kan ook zien met de muis welk deel van de muis is gebruikt om te klikken. Dat
     }
   });
 </script>
-
+```
 # Propagation
 Als een handler op een button zit in een p dan betekent dat dat de handler effect heeft op de P en op de Button. Om dit tegen te gaan heb je propagation. Je kan op een element de event. stopPropagation oproepen wanneer een specifieke knop is ingedrukt en dan gebeurt dit niet.
 Alle objects hebben ook een target. Hierdoor kan je direct inzien of je de correcte node hebt.
