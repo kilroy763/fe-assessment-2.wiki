@@ -1,10 +1,11 @@
 https://eloquentjavascript.net/18_http.html
 # The protocol
 Een request ziet er als volgt uit:
+```
 GET /18_http.html HTTP/1.1
 Host: eloquentjavascript.net
 User-Agent: Your browser's name
-
+```
 GET is een method en toont dat we iets willen ontvangen. Je hebt ook delete, post en put.
 /18_http.html is het pad 
 HTTP/1.1 is de variant van het protocol HTTP
