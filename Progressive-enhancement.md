@@ -7,7 +7,8 @@ Als dit correct is uitgevoerd is jouw pagina progressive enhanced
 
 #### html
 Stel je maakt een form met een image input. In plain html codeer je het als volgt:
-```  <form>
+``` 
+<form>
      <label for="img">Profielfoto</label>
       <input type="file" id="img"  accept="image/*" onchange="ziebestand()">
       <img src="img/user.png" alt="afbeelding voorbeeld">
