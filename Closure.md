@@ -1,7 +1,7 @@
 # Closure
 
 een voorbeeld van closure:
-
+```
 const myName = "Max"
 
 function printName() {
@@ -9,7 +9,7 @@ function printName() {
 }
 
 printName()
-
+```
 elke scope heeft toegang tot alles buiten zijn scope. Zo is het hele JS bestand een scope maar ook de function. Dus de function heeft toegang tot de const
 
 Dit kan ook met een functie in een functie:
